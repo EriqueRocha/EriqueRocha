@@ -17,15 +17,15 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 19 September 2025 - To: 03 December 2026
+From: 19 September 2025 - To: 04 December 2026
 
-Total Time: 1,355 hrs 53 mins
+Total Time: 1,356 hrs 45 mins
 
-Java               819 hrs 19 mins       ███████████████░░░░░░░░░░   60.43 %
+Java               820 hrs 10 mins       ███████████████░░░░░░░░░░   60.45 %
 Terraform          57 hrs 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 %
 Python             54 hrs 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 %
-Rust               48 hrs 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 %
-Dart               47 hrs 56 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 %
+Rust               48 hrs 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 %
+Dart               47 hrs 56 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 %
 JavaScript         36 hrs 43 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.71 %
 ```
 
